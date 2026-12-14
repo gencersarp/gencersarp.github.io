@@ -558,7 +558,65 @@
       transform: translateY(-1px);
     }
 
-    /* ── Projects ── */
+    /* ── Projects & Manuscripts ── */
+    .papers-subhead {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; flex-wrap: wrap;
+      margin: 0 0 0.95rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem; color: var(--blue-lt);
+      letter-spacing: 0.16em; text-transform: uppercase;
+    }
+    .papers-subhead span:last-child {
+      color: var(--muted); font-size: 0.64rem; letter-spacing: 0.1em;
+    }
+    .papers-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.85rem;
+      margin-bottom: 2.2rem;
+    }
+    .paper-card {
+      padding: 1.4rem 1.6rem;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .paper-top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.6rem; margin-bottom: 0.55rem;
+    }
+    .paper-field {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.63rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--blue-lt);
+    }
+    .paper-pdf-btn {
+      display: inline-flex; align-items: center; gap: 0.32rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem; font-weight: 500;
+      color: var(--blue); background: var(--blue-dim);
+      border: 1px solid var(--border-hov);
+      padding: 0.2rem 0.58rem; border-radius: 6px;
+      text-decoration: none; white-space: nowrap;
+      transition: background 0.2s, color 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+    .paper-pdf-btn:hover {
+      background: var(--blue); color: #031318;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(34,211,238,0.28);
+    }
+    .paper-title {
+      font-size: 0.96rem; font-weight: 600; color: var(--text);
+      line-height: 1.4; margin-bottom: 0.55rem;
+    }
+    .paper-title a {
+      color: inherit; text-decoration: none; transition: color 0.2s;
+    }
+    .paper-title a:hover { color: var(--blue-lt); }
+    .paper-desc {
+      font-size: 0.81rem; color: var(--muted); line-height: 1.65;
+      margin-bottom: 0.85rem;
+    }
+    @media (max-width: 680px) { .papers-grid { grid-template-columns: 1fr; } }
+
     .proj-grid {
       display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem;
     }
@@ -706,7 +764,7 @@
           <span class="stat-label">Internships</span>
         </div>
         <div class="stat">
-          <span class="stat-num">2</span>
+          <span class="stat-num">3</span>
           <span class="stat-label">Research positions</span>
         </div>
         <div class="stat">
@@ -836,8 +894,110 @@
 <section id="research">
   <div class="container">
     <p class="section-label fade"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6l-4 9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1l-4-9V3"/></svg>// research</p>
-    <h2 class="section-title fade">Research</h2>
+    <h2 class="section-title fade">Research &amp; Preprints</h2>
+
+    <div class="papers-subhead fade">
+      <span>Selected Sole-Author Manuscripts (2026)</span>
+      <span>Full-Text Open PDFs</span>
+    </div>
+
+    <div class="papers-grid">
+
+      <article class="glass paper-card tl-featured fade" data-glow>
+        <div>
+          <div class="paper-top">
+            <span class="paper-field">Online Learning · 2026</span>
+            <a href="/papers/full-swap-regret-convex-losses.pdf" target="_blank" rel="noopener" class="paper-pdf-btn">PDF · 18 pp ↗</a>
+          </div>
+          <h3 class="paper-title">
+            <a href="/papers/full-swap-regret-convex-losses.pdf" target="_blank" rel="noopener">Full Swap Regret for Convex Losses in Higher Dimensions</a>
+          </h3>
+          <p class="paper-desc">
+            Explicit polynomial-time learner achieving expected full swap regret Õ(T<sup>d/(d+1)</sup>) for adaptive convex Lipschitz losses on [0,1]<sup>d</sup>, improving the 2D rate from T<sup>3/4</sup> to T<sup>2/3</sup>, with a finite supporting-plane LP for smooth losses and calibration corollaries.
+          </p>
+        </div>
+        <div class="chip-row">
+          <span class="tag">Swap Regret</span><span class="tag">Convex Optimization</span><span class="tag">Calibration</span>
+        </div>
+      </article>
+
+      <article class="glass paper-card tl-featured fade" data-glow>
+        <div>
+          <div class="paper-top">
+            <span class="paper-field">Complexity &amp; Social Choice · 2026</span>
+            <a href="/papers/circuit-condorcet-winners-pcw-pnp.pdf" target="_blank" rel="noopener" class="paper-pdf-btn">PDF · 18 pp ↗</a>
+          </div>
+          <h3 class="paper-title">
+            <a href="/papers/circuit-condorcet-winners-pcw-pnp.pdf" target="_blank" rel="noopener">Circuit Condorcet Winners and the Equality PCW = P<sup>NP</sup></a>
+          </h3>
+          <p class="paper-desc">
+            Proves PCW = P<sup>NP</sup>, settling the deterministic upper bound left open by Gilboa, Goldberg, Koutsoupias, and Nisan for circuit-described elections by casting the majority margin as a zero-sum game solved via projected online gradient descent with an NP oracle.
+          </p>
+        </div>
+        <div class="chip-row">
+          <span class="tag">P<sup>NP</sup>-Completeness</span><span class="tag">Zero-Sum Games</span><span class="tag">Maximal Lotteries</span>
+        </div>
+      </article>
+
+      <article class="glass paper-card fade" data-glow>
+        <div>
+          <div class="paper-top">
+            <span class="paper-field">Algorithmic Game Theory · 2026</span>
+            <a href="/papers/popularity-enemy-aversion.pdf" target="_blank" rel="noopener" class="paper-pdf-btn">PDF · 34 pp ↗</a>
+          </div>
+          <h3 class="paper-title">
+            <a href="/papers/popularity-enemy-aversion.pdf" target="_blank" rel="noopener">Popularity under Enemy Aversion</a>
+          </h3>
+          <p class="paper-desc">
+            Establishes Σ<sub>2</sub><sup>p</sup>-completeness of popular-partition existence under symmetric friendship (resolving a question of Csáji et al.), P<sup>NP</sup>-completeness of strong popularity, FP<sup>NP</sup>-completeness of mixed popular partitions, and polynomial algorithms on sparse graphs.
+          </p>
+        </div>
+        <div class="chip-row">
+          <span class="tag">Hedonic Games</span><span class="tag">Popular Partitions</span><span class="tag">Σ<sub>2</sub><sup>p</sup></span>
+        </div>
+      </article>
+
+      <article class="glass paper-card fade" data-glow>
+        <div>
+          <div class="paper-top">
+            <span class="paper-field">Computational Social Choice · 2026</span>
+            <a href="/papers/bipartisan-set-tournament-p-complete.pdf" target="_blank" rel="noopener" class="paper-pdf-btn">PDF · 11 pp ↗</a>
+          </div>
+          <h3 class="paper-title">
+            <a href="/papers/bipartisan-set-tournament-p-complete.pdf" target="_blank" rel="noopener">The Bipartisan Set of a Tournament Is P-Complete</a>
+          </h3>
+          <p class="paper-desc">
+            Shows P-completeness (and TC<sup>0</sup>-hardness) under logspace reductions for membership in the bipartisan set, minimal covering set, and iterated uncovered set of an explicit tournament, resolving an open question in the <em>Handbook of Computational Social Choice</em>.
+          </p>
+        </div>
+        <div class="chip-row">
+          <span class="tag">Tournaments</span><span class="tag">P-Completeness</span><span class="tag">Bipartisan Set</span>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="papers-subhead fade">
+      <span>Research Positions</span>
+      <span></span>
+    </div>
+
     <div class="timeline">
+
+      <div class="glass tl-card fade" data-glow>
+        <div class="tl-meta">2025 – 2026</div>
+        <div>
+          <div class="tl-co"><img class="co-logo" src="/photos/logos/ox.png" alt="">University of Oxford</div>
+          <div class="tl-role">Researcher — Algorithmic Game Theory &amp; Computational Complexity</div>
+          <ul class="tl-bullets">
+            <li>Proved exact complexity classifications and equilibrium existence bounds for coalition stability, popularity, and succinct tournament solutions.</li>
+            <li>Built Python and C verification suites to audit hardness reductions and search for minimal counterexamples on small graphs.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="tag">Complexity Theory</span><span class="tag">Game Theory</span><span class="tag">Online Learning</span><span class="tag">Python / C</span>
+          </div>
+        </div>
+      </div>
 
       <div class="glass tl-card fade" data-glow>
         <div class="tl-meta">2024 –</div>
