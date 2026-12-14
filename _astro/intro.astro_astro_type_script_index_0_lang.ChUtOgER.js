@@ -1,0 +1,1 @@
+import{n as r}from"./router.C9lgjDKd.js";function t(){const e=document.getElementById("intro-enter");!e||e.__wired||(e.__wired=!0,e.addEventListener("click",n=>{n.preventDefault(),r("/home")}))}t();document.addEventListener("astro:page-load",t);
