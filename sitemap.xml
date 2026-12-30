@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gencersarp.github.io/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/home</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
-  <url><loc>https://gencersarp.github.io/about</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://gencersarp.github.io/research</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://gencersarp.github.io/competitions</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/blog</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://gencersarp.github.io/papers/full-swap-regret-convex-losses</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/papers/full-swap-regret-convex-losses.pdf</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/papers/circuit-condorcet-winners-pcw-pnp</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/papers/circuit-condorcet-winners-pcw-pnp.pdf</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/papers/popularity-enemy-aversion</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/papers/popularity-enemy-aversion.pdf</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/papers/bipartisan-set-tournament-p-complete</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gencersarp.github.io/papers/bipartisan-set-tournament-p-complete.pdf</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/home</loc><lastmod>2026-12-30</lastmod><priority>1.0</priority></url>
+  <url><loc>https://gencersarp.github.io/about</loc><lastmod>2026-12-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://gencersarp.github.io/research</loc><lastmod>2026-12-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://gencersarp.github.io/competitions</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/blog</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gencersarp.github.io/papers/full-swap-regret-convex-losses</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/papers/full-swap-regret-convex-losses.pdf</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/papers/circuit-condorcet-winners-pcw-pnp</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/papers/circuit-condorcet-winners-pcw-pnp.pdf</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/papers/popularity-enemy-aversion</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/papers/popularity-enemy-aversion.pdf</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/papers/bipartisan-set-tournament-p-complete</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://gencersarp.github.io/papers/bipartisan-set-tournament-p-complete.pdf</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
 </urlset>
